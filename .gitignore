@@ -1,0 +1,24 @@
+# WordPress sensitive & core files (never commit credentials or wp-config.php)
+wp-config.php
+wp-config-local.php
+.env
+.env.*
+*.log
+*.sql
+*.sql.gz
+*.wpress
+
+# Local archives & OS files
+*.zip
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# WordPress uploads / cache / node_modules
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade/
+wp-content/wflogs/
+node_modules/
+.vscode/
+.idea/
