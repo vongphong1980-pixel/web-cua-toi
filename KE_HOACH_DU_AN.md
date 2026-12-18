@@ -24,11 +24,11 @@
 
 | Thành viên | Vai trò chính | Công việc phụ trách | Sản phẩm bàn giao |
 | :--- | :--- | :--- | :--- |
-| **[Thành viên 1]** | UI/UX & Elementor | Thiết kế Trang chủ, Giới thiệu, Không gian quán, chỉnh Responsive Mobile/Desktop | Hệ thống trang Elementor, nhận diện màu `#FAF7F2` / `#1E3A2B` |
-| **[Thành viên 2]** | WooCommerce & Bán hàng | Nhập 30 món ăn, cấu hình Giỏ hàng, Thanh toán (COD/Chuyển khoản), Mã giảm giá | Thực đơn 30 món đồng bộ WooCommerce, luồng đặt món mang về |
-| **[Thành viên 3]** | Nội dung & SEO | Lên cấu trúc 5 chuyên mục, viết 20 bài chuẩn SEO, cấu hình Yoast SEO & Search Console | 20 bài viết, `post-sitemap.xml`, khai báo lập chỉ mục Google |
-| **[Thành viên 4]** | Lập trình Plugin & Tương tác | Code plugin `qnm-restaurant-tools.php`, Đặt bàn, Liên hệ, Zalo/FB, đánh giá CusRev | Plugin `v2.0.0`, AJAX Add-to-Cart, trang Liên hệ & Đặt bàn |
-| **[Thành viên 5]** | Hạ tầng, Bảo mật & Git | Cấu hình tên miền `.id.vn` + HTTPS, Loginizer, UpdraftPlus, Site Kit, GitHub & Nhật ký AI | Repo GitHub chuẩn (`README`, `LICENSE`, `.gitignore`), bản backup `133.3 MB` |
+| ** Đỗ Ngọc Bảo Thi ** | UI/UX & Elementor | Thiết kế Trang chủ, Giới thiệu, Không gian quán, chỉnh Responsive Mobile/Desktop | Hệ thống trang Elementor, nhận diện màu `#FAF7F2` / `#1E3A2B` |
+| ** Trần Tiến Đạt ** | WooCommerce & Bán hàng | Nhập 30 món ăn, cấu hình Giỏ hàng, Thanh toán (COD/Chuyển khoản), Mã giảm giá | Thực đơn 30 món đồng bộ WooCommerce, luồng đặt món mang về |
+| ** Trương Ngọc Ánh Tuyết ** | Nội dung & SEO | Lên cấu trúc 5 chuyên mục, viết 20 bài chuẩn SEO, cấu hình Yoast SEO & Search Console | 20 bài viết, `post-sitemap.xml`, khai báo lập chỉ mục Google |
+| ** Nguyễn Duy Tấn Anh ** | Lập trình Plugin & Tương tác | Code plugin `qnm-restaurant-tools.php`, Đặt bàn, Liên hệ, Zalo/FB, đánh giá CusRev | Plugin `v2.0.0`, AJAX Add-to-Cart, trang Liên hệ & Đặt bàn |
+| ** Vòng Anh Trúc Dung ** | Hạ tầng, Bảo mật & Git | Cấu hình tên miền `.id.vn` + HTTPS, Loginizer, UpdraftPlus, Site Kit, GitHub & Nhật ký AI | Repo GitHub chuẩn (`README`, `LICENSE`, `.gitignore`), bản backup `133.3 MB` |
 
 ---
 
